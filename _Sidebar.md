@@ -1,5 +1,5 @@
 ## Planeación
-* Firma de contrato
+* [contrato](ver_contrato) 
 ----
 ### Análisis
 * Firma de contrato
