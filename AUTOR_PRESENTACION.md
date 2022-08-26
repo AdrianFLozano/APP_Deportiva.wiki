@@ -1,4 +1,4 @@
-# Welcome to the APP_Depotiva wiki!
+# Welcome to the APP_Deportiva wiki!
 
 Adrián Felipe Lozano Leiva
 ----
