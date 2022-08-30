@@ -1,10 +1,8 @@
 ## Planeación
-* [contrato](ver_contrato) 
-* [Acta](ver_Acta) 
-----
-### Análisis
-* Firma de contrato
+* Firma de contrato 
+  [contrato](ver_contrato) 
 * Firma de Acta
+  [Acta](ver_Acta) 
 ----
 ### Diseño
 [Diagrama](Diagra_De_Clases)
