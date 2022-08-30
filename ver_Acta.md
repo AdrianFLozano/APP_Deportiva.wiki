@@ -1,1 +1,1 @@
-El contrato de la aplicación deportiva se oficializo mediante la firma en el siguiente contrato firmado el 28/08/2022 [Descargar contrato] ([acta Firmada.pdf](https://github.com/AdrianFLozano/APP_Deportiva/files/9456725/acta.Firmada.pdf))
+El contrato de la aplicación deportiva se oficializo mediante la firma en el siguiente contrato firmado el 28/08/2022 [Descargar Acta]([acta Firmada.pdf(https://github.com/AdrianFLozano/APP_Deportiva/files/9456725/acta.Firmada.pdf))
