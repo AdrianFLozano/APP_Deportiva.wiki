@@ -3,6 +3,7 @@
 ----
 ### Análisis
 * Firma de contrato
+* Firma de Acta
 ----
 ### Diseño
 [Diagrama](Diagra_De_Clases)
