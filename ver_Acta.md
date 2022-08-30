@@ -1,0 +1,1 @@
+El contrato de la aplicación deportiva se oficializo mediante la firma en el siguiente contrato firmado el 28/08/2022 
