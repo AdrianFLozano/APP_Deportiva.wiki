@@ -9,7 +9,7 @@
 ----
 ### Diseño
 * Casos de uso
-[Diagrama UML](UML) 
+[Diagrama Casos](Casos de uso) 
 * UML
 [Diagrama UML](UML)
 ----
