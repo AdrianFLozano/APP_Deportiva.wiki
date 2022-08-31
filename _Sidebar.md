@@ -1,11 +1,11 @@
 ## Planeación
 * Firma de contrato 
-  [contrato](ver_contrato) 
+  [contrato](contrato) 
 * Firma de Acta
-  [Acta](ver_Acta) 
+  [Acta](Acta) 
 ----
 ## Cronograma
- [Cronograma](ver_Cronograma) 
+ [Ver_Cronograma](Cronograma) 
 ----
 ### Diseño
 [Diagrama](Diagra_De_Clases)
