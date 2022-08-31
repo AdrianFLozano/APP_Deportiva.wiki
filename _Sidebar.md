@@ -8,8 +8,8 @@
  * [Ver Cronograma](Cronograma) 
 ----
 ### Diseño
-* Diagrama Casos de uso 
-  [Diagrama](Casos de uso) 
+* UML
+[Diagrama UML](UML) 
 * UML
 [Diagrama UML](UML)
 ----
