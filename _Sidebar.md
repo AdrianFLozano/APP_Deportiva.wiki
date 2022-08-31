@@ -5,7 +5,7 @@
   [Acta](Acta) 
 ----
 ## Cronograma
- [Ver Cronograma](Cronograma) 
+ * [Ver Cronograma](Cronograma) 
 ----
 ### Diseño
 [Diagrama](Diagra_De_Clases)
