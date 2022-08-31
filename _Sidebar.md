@@ -4,6 +4,9 @@
 * Firma de Acta
   [Acta](ver_Acta) 
 ----
+## Cronograma
+ [Acta](ver_Cronograma) 
+----
 ### Diseño
 [Diagrama](Diagra_De_Clases)
 ----
