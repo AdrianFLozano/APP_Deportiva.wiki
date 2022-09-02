@@ -3,9 +3,8 @@
   [contrato](contrato) 
 * Firma de Acta
   [Acta](Acta) 
-----
-## Cronograma
- * [Ver Cronograma](Cronograma) 
+* Cronograma
+ [Ver Cronograma](Cronograma) 
 ----
 ### Diseño
 * Casos de uso
