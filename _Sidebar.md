@@ -19,5 +19,5 @@
 * Back-end
 * Front-end
 ----
-### implementación
+### Pruebas
 ---
