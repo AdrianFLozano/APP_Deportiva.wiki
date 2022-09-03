@@ -6,8 +6,8 @@
 * Cronograma
  [Ver Cronograma](Cronograma) 
 ----
-### Analisis
-*Requerimientos
+## Analisis
+* Requerimientos
 ----
 ### Diseño
 * Casos de uso
@@ -15,7 +15,9 @@
 * UML
 [Diagrama UML](UML)
 ----
-### Pruebas
----
+## Desarrollo
+* Back-end
+* Front-end
+----
 ### implementación
 ---
