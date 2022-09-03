@@ -1,1 +1,1 @@
-Cronograma para la entrega de la app [Descargar](https://github.com/AdrianFLozano/APP_Deportiva/files/9457415/APP_DEPORTIVA.pdf)
+Cronograma para la entrega de la app [Descargar](https://github.com/AdrianFLozano/APP_Deportiva/files/9483561/APP_DEPORTIVA.pdf)
