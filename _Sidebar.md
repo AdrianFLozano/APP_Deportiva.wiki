@@ -6,13 +6,14 @@
 * Cronograma
  [Ver Cronograma](Cronograma) 
 ----
+### Analisis
+*Requerimientos
+----
 ### Diseño
 * Casos de uso
 [Diagrama Casos](Diagrama) 
 * UML
 [Diagrama UML](UML)
-----
-### Construcción
 ----
 ### Pruebas
 ---
