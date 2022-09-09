@@ -10,10 +10,10 @@
 * [Requerimientos](Requerimientos) 
 ----
 ### Diseño
-* Casos de uso
-[Diagrama Casos](Diagrama) 
-* UML
-[Diagrama UML](UML)
+* [Diagrama Casos](Diagrama) 
+
+* [Diagrama UML](UML)
+
 ----
 ## Desarrollo
 * Back-end
