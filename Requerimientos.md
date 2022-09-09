@@ -1,4 +1,4 @@
 
-|Primer requisito|Que?|Quien|Como?|
+|Requisitos|Descripcion|Quien?|Como?|
 |--|--|--|--|
-|Mostrar listado de estudiantes|
+|Listado|Mostrar lista de estudiantes por edades|Cliente|Mediante una tabla|
