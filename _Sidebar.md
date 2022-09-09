@@ -7,7 +7,7 @@
  [Ver Cronograma](Cronograma) 
 ----
 ## Analisis
-* [Ver Cronograma](Cronograma) 
+* [Requerimientos](Requerimientos) 
 ----
 ### Diseño
 * Casos de uso
