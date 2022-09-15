@@ -1,6 +1,6 @@
 
 |Requisitos|Descripcion|Quien?|Como?|SI/NO|
-|--|--|--|--|--|
+|--|--|--|--|--|--|
 |Listado|Mostrar lista de estudiantes por edades|Cliente|El usuario tendrá un filtro por edades para el estudiante, así el resultado saldrá en una tabla, 
 mostrando cada estudiante del año elegido|SI|
 |Pago|Mostar dia a pagar|Desarrollador|Mediante un correo avisar el dia a pagar|SI|
