@@ -1,1 +1,5 @@
-Welcome to the APP_Deportiva wiki!
+#Bienvenidos a la app_Deportiva
+
+Aplicación para gestionar los estudiantes de un club deportivo. 
+Controla la asistencia y pago mensual, el cual Permite listar por edades. 
+
