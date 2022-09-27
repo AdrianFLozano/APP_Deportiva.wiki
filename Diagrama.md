@@ -8,3 +8,5 @@
 | [A800] | Control. | Alta |
 | [A810] | Cancelar. | Alta |
 | [A805] | Asistencia. | Media |
+## Diagrama Casos de uso
+![](C:\Users\HP\Desktop\Ing software\Casos de uso)
