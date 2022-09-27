@@ -9,4 +9,4 @@
 | [A810] | Cancelar. | Alta |
 | [A805] | Asistencia. | Media |
 ## Diagrama Casos de uso
-![](C:\Users\HP\Desktop\Ing software\Casos de uso)
+[Casos-de-uso.jpg](https://postimg.cc/cgFjFj9D)
