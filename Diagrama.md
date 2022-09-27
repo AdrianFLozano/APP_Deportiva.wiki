@@ -2,7 +2,7 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [A801] | Registrarse.   | Alta |
+| [A801](A801-RegistrarUsuario) | Registrarse.   | Alta |
 | [A843] | Lista. | Alta |
 | [A821] | Pago. | Media |
 | [A800] | Control. | Alta |
