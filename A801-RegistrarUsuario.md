@@ -31,5 +31,5 @@
 |  | 3.2. Volver a la pantalla de crear cita|
 | 4.Fecha errónea | 4.1. Mensaje en pantalla "Digite bien la fecha" |
 | 5.Correo invalido | 5.1. Mensaje en pantalla "Digite bien el correo" |
-| 5.Identificacion incorrecta | 5.1. Mensaje en pantalla "Digite bien la identificación" |
-|  | 5.2. Escoja el tipo de identificación|
+| 6.Identificacion incorrecta | 6.1. Mensaje en pantalla "Digite bien la identificación" |
+|  | 6.2. Escoja el tipo de identificación|
