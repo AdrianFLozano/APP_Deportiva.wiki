@@ -12,7 +12,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![Sin título](https://user-images.githubusercontent.com/112134857/192658726-064027d8-ca21-46a1-bd58-3db48a54c1dc.png)|
-| Autor | Adrian Lozano - 22/00/2022 |
+| Autor | Adrian Lozano - 22/09/2022 |
 
 ## Flujo
 
