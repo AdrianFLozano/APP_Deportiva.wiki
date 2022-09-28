@@ -27,6 +27,9 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de crear cita|
+| 3. campos vacíos | 3.1. Mensaje en pantalla "Datos vacíos"  |
+|  | 3.2. Volver a la pantalla de crear cita|
+| 4.Fecha errónea | 4.1. Mensaje en pantalla "Digite bien la fecha" |
+| 5.Correo invalido | 5.1. Mensaje en pantalla "Digite bien el correo" |
+| 5.Identificacion incorrecta | 5.1. Mensaje en pantalla "Digite bien la identificación" |
+|  | 5.2. Escoja el tipo de identificación|
