@@ -20,9 +20,9 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a hoy|
-| | 5. Validar la fecha de cita sea mayor a hoy|
-| | 6. Validar el tipo de fecha según la edad
+| | 4. Validar que la fecha de nacimiento menor a la fecha actual|
+| | 5. Validar correo electrónico|
+| | 6. Validar la identificación y tipo de identificación
 ## Excepciones
 
 | Paso | Solución|
