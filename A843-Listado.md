@@ -18,18 +18,15 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que la fecha de nacimiento menor a la fecha actual|
-| | 5. Validar correo electrónico|
-| | 6. Validar la identificación y tipo de identificación
+| 1. Registrar la categoría escogida |  |
+| 2. Hacer click sobre botón "filtrar"| 3. Validar que se haya escogido una opción  |
+| | 4. Validar que hayan estudiantes en la categoría escogida|
+
+
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. campos vacíos | 3.1. Mensaje en pantalla "Datos vacíos"  |
-|  | 3.2. Volver a la pantalla de crear cita|
-| 4.Fecha errónea | 4.1. Mensaje en pantalla "Digite bien la fecha" |
-| 5.Correo invalido | 5.1. Mensaje en pantalla "Digite bien el correo" |
-| 6.Identificacion incorrecta | 6.1. Mensaje en pantalla "Digite bien la identificación" |
-|  | 6.2. Escoja el tipo de identificación|
+| 3. opción sin escoger | 3.1. Mensaje en pantalla "Escoja una categoria a buscar"  |
+|  | 3.2. Volver a la pantalla de listado|
+| 4.Sin estudiantes | 4.1. Mensaje en pantalla "No existen estudiantes en la categoria escogida" |
