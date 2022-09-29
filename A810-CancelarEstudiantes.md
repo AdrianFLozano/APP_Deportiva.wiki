@@ -11,7 +11,7 @@
 | Requerimiento  base  |[A810]|
 | Precondiciones  | Estar registrado|
 | Postcondiciones | N/A |
-| Mockup| ![image](https://user-images.githubusercontent.com/112134857/193119773-e25856e8-75bd-4872-a109-fd0b05ee3350.png)|
+| Mockup| ![image](https://user-images.githubusercontent.com/112134857/193127954-6b0e0f37-35b7-48b2-aa06-62d09d26c8ba.png)|
 | Autor | Adrian Lozano - 22/09/2022 |
 
 ## Flujo
