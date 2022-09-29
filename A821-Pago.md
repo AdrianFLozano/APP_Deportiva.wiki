@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Actor | usuario |
-| Nombre | Lista |
+| Nombre | Pago |
 | Descripción | función donde mostrara el día a pagar a cada estudiante mediante un aviso por correo para mantener al cliente atento a los días establecidos. |
 | Datos entrada| N/A|
 | Datos salida| Mensaje al correo|
