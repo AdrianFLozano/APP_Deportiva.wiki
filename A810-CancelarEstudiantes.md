@@ -1,10 +1,10 @@
-### Control
+### Cancelar
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Actor | usuario |
-| Nombre | Control |
+| Nombre | Cancelar |
 | Descripción | Si un cliente desea dejar de usar nuestros servicios, el usuario tendrá la opción de cancelar la matricula del estudiante, esta acción eliminara al usuario de la lista o tabla si se llega a buscar eventualmente.|
 | Datos entrada| N/A|
 | Datos salida| N/A|
