@@ -2,11 +2,11 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [A801](A801-RegistrarUsuario) | Registrarse.   | Alta |
-| [A843](A843-Listado) | Lista. | Alta |
+| [A801](A801-RegistrarUsuario) | Ingresar.   | Alta |
+| [A843](A843-Listado) | Filtrar datos. | Alta |
 | [A821](A821-Pago) | Pago. | Media |
 | [A800](A800-ControlPago) | Control. | Alta |
-| [A810](A810-CancelarEstudiantes) | Cancelar. | Alta |
+| [A810](A810-CancelarEstudiantes) | Cancelar matriculas. | Alta |
 | [A805](A805-RegistrarAsistencia) | Asistencia. | Media |
 ## Diagrama Casos de uso
 ![image](https://user-images.githubusercontent.com/112134857/192661398-2ba9e8f7-1e9b-4889-a592-97c3ef6607f8.png)
