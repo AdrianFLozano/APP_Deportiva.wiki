@@ -10,7 +10,7 @@
 * [Requerimientos](Requerimientos) 
 ----
 ### Diseño
-* [Diagrama casos de uso](Casos de uso) 
+* [Diagrama casos de uso] 
 * [Listado general de casos de uso](Listado)
 * [Diagrama UML](UML)
 
