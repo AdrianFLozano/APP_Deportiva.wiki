@@ -1,10 +1,10 @@
-### Registrarse
+### Ingresar
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Actor | usuario |
-| Nombre | Crear usuario-Registrarse |
+| Nombre | Crear usuario-Ingresar |
 | Descripción | La aplicación tendrá un apartado para registrarse, el usuario brindara los dato, como nombre, edad, correo y tarjeta o cedula de identidad, así quedara guardado en la base de datos. ) |
 | Datos entrada| nombre, identificación, fecha de Nacimiento del estudiante, correo|
 | Datos salida| N/A |
