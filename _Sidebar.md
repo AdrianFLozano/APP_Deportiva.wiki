@@ -13,7 +13,7 @@
 * [casos de uso](Diagrama)
 * [Listado general de casos de uso](Listado)
 * [Diagrama UML](UML)
-
+* [Diagrama entidades][Diagrama]
 ----
 ## Desarrollo
 * Back-end
