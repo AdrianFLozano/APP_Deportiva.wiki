@@ -10,9 +10,9 @@
 * [Requerimientos](Requerimientos) 
 ----
 ### Diseño
-* [casos de uso](DiagramaCasosDeUso)
+* [casos entidades](DiagramaCasosDeUso)
 * [Listado general de casos de uso](Listado)
-* [Diagrama entidades](DiagramaEntidades)
+* [Diagrama usos](DiagramaEntidades)
 ----
 ## Desarrollo
 * Back-end
