@@ -10,7 +10,7 @@
 * [Requerimientos](Requerimientos) 
 ----
 ### Diseño
-* [casos de uso](DiagramaCasosDeUso)
+* [casos de uso](DiagramaCasosUso)
 * [Listado general de casos de uso](Listado)
 * [Diagrama entidades](DiagramaEntidades)
 ----
