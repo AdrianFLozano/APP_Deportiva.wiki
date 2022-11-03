@@ -1,8 +1,8 @@
 ## Planeación
 * Firma de contrato 
-  [contrato](contrato) 
+  [contrato](ver_Contrato) 
 * Firma de Acta
-  [Acta](Acta) 
+  [Acta](ver_Acta) 
 * Cronograma
  [Ver Cronograma](Cronograma) 
 ----
