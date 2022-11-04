@@ -4,7 +4,7 @@ Controla la asistencia y pago mensual, el cual Permite listar por edades.
 
 ***
 
-#Presentacion
+# Presentacion
 * Adrian Felipe Lozano Leiva
 * Universidad central
 * 5° semestre-Ingeniería de sistemas
@@ -12,7 +12,7 @@ Controla la asistencia y pago mensual, el cual Permite listar por edades.
 
 ***
 
-#Objeto
+# Objeto
 Se creara una aplicación web para la gestión de servicios en un club de taekwondo, se realizara con interfaz de usuario para facilitar el entendimiento  
 
 
