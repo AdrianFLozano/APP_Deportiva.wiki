@@ -5,10 +5,10 @@ Controla la asistencia y pago mensual, el cual Permite listar por edades.
 ***
 
 #Presentacion
-Adrian Felipe Lozano Leiva//
-Universidad central
-5° semestre-Ingeniería de sistemas
-alozanol@ucentral.edu.co
+* Adrian Felipe Lozano Leiva
+* Universidad central
+* 5° semestre-Ingeniería de sistemas
+* alozanol@ucentral.edu.co
 
 ***
 
