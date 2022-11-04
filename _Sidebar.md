@@ -12,7 +12,7 @@
 ### Diseño
 * [Diagrama caso de uso](DiagramaCasosDeUsos)
 * [Listado general de casos de uso](Listado)
-* [Diagrama Entidades](DiagramaCasosDeUso)
+* [Diagrama Entidades](DiagramaEntidades)
 ----
 ## Desarrollo
 * Back-end
